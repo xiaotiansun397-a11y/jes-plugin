@@ -1,0 +1,20 @@
+{
+  "name": "jes",
+  "interface": {
+    "displayName": "JES"
+  },
+  "plugins": [
+    {
+      "name": "jes",
+      "source": {
+        "source": "local",
+        "path": "./plugins/jes"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    }
+  ]
+}

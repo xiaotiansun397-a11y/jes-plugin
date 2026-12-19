@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "jes": {
+      "type": "http",
+      "url": "https://jesvideos.com/api/mcp",
+      "tool_timeout_sec": 1200
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "jes",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Make short product videos for Vietnamese sellers on JES with your own JES points.",
   "author": {
     "name": "J.E.S",
@@ -12,7 +12,7 @@
   "interface": {
     "displayName": "JES",
     "shortDescription": "Làm video bán hàng trên JES ngay trong Codex.",
-    "longDescription": "Kết nối tài khoản JES để AI viết kịch bản, tải ảnh sản phẩm và làm video bán hàng tiếng Việt bằng điểm JES của bạn. Lần nào trừ điểm cũng báo giá và hỏi bạn trước; tạo lỗi thì tự hoàn điểm. Giá y như trên web JES.",
+    "longDescription": "Kết nối tài khoản JES để AI tải ảnh sản phẩm, làm video ngay trên bảng vẽ JES của bạn rồi gửi link để bạn mở xem. AI chỉ trừ điểm khi bạn bảo nó tạo; tạo lỗi thì tự hoàn điểm. Giá y như trên web JES.",
     "developerName": "J.E.S",
     "category": "Creativity",
     "capabilities": ["Read", "Write", "Interactive"],
@@ -21,8 +21,8 @@
     "logo": "./assets/logo.svg",
     "composerIcon": "./assets/logo.svg",
     "defaultPrompt": [
-      "Làm video quảng cáo 15 giây cho sản phẩm này",
-      "Hôm nay mình còn dùng được bao nhiêu điểm JES?",
+      "Tạo bảng vẽ mới trên JES, làm video 5 giây từ ảnh sản phẩm này",
+      "Tài khoản JES của mình còn bao nhiêu điểm?",
       "Xem các video mình đã làm trên JES"
     ]
   },
